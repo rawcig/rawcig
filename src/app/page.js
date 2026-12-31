@@ -19,11 +19,11 @@ const rawh = {
   linkedin: "https://www.linkedin.com/in/sokdara-neang-b69817406/",
   telegram: "https://telegram.me/rawcig",
   facebook: "https://www.facebook.com/rawcig",
-  footerYear: 2026,
+  footerYear: new Date().getFullYear(),
 };
 
 const ABOUT = {
-  bio: "I'm an MIS student at SETEC institute who likes building things end-to-end — from backend logic to the frontend they run on, almost called myself a fullstack? Most of my time goes into web apps, and now I start learning Spring boot, API to improve my backend skills.",
+  bio: "I'm an MIS student at SETEC Institute who likes building things end-to-end — from the backend logic to the frontend it runs on (so... almost full-stack?). Most of my time goes into web apps, and right now I'm learning Spring Boot and REST APIs to level up my backend skills.",
   facts: [
     { icon: "fa-solid fa-graduation-cap", label: "Studying", value: "Management Information Systems" },
     { icon: "fa-solid fa-location-dot", label: "Based in", value: "Phnom Penh, Cambodia" },
@@ -40,13 +40,13 @@ const PROJECTS = [
     tagColors: ["purple"],
     github: "https://github.com/rawcig/event-mgt.git",
     demo: "https://wp-laravel-midterm.onrender.com/",
-    icon: "fa-solid fa-cart-shopping",
+    icon: "fa-solid fa-calendar-check",
     accent: "var(--accent)",
     accentBg: "var(--accent-bg)",
   },
   {
     title: "Web-hosting on AWS EC2",
-    description: "Hosting my static web page on AWS EC2 with Ubuntu Server.",
+    description: "Hosting my own static site on an AWS EC2 instance running Ubuntu Server, served through Nginx — documented step by step in a YouTube series.",
     tags: ["Ubuntu Server", "Nginx", "Linux"],
     tagColors: ["purple"],
     github: "https://www.youtube.com/watch?v=5DNk6uGO6rI&list=PLTvEyjZNgG4w",
@@ -58,11 +58,10 @@ const PROJECTS = [
   },
   {
     title: "This Portfolio",
-    description: "This website built with Next.js, iOS inspired card design with a floating dock nav, entrance animations, all iterated and debugged from scratch.",
+    description: "The site you are on — built with Next.js, an iOS-inspired glass card design, a floating dock nav and spring animations, iterated and debugged from scratch.",
     tags: ["Next.js", "React", "Framer Motion"],
     tagColors: ["purple"],
-    github: "https://github.com/rawcig",
-    demo: "#",
+    github: "https://github.com/rawcig/rawcig",
     icon: "fa-solid fa-layer-group",
     accent: "var(--accent)",
     accentBg: "var(--accent-bg)",
@@ -79,28 +78,28 @@ const LINUX = {
 
 const EXTRA = [
   {
-    title: "ADOBE fundamentals",
-    excerpt: "Working through photoshop, illustrator, and after effects to learn the basics of design.",
+    title: "Adobe fundamentals",
+    excerpt: "Working through Photoshop, Illustrator and After Effects to learn the basics of design.",
     date: "finished",
     readTime: "School",
-    tags: ["ADOBE", "Design"],
+    tags: ["Adobe", "Design"],
     tagColors: ["teal"],
     href: "#",
     status: "check",
   },
   {
     title: "System Analysis",
-    excerpt: "Learning fundamentals of system analysis and design. Making use case diagrams, ERD diagrams and simplifying.",
+    excerpt: "Fundamentals of system analysis and design — use case diagrams, ERDs and simplifying real-world processes.",
     date: "finished",
     readTime: "School",
-    tags: ["DATA"],
+    tags: ["Data", "UML"],
     tagColors: ["teal"],
     href: "#",
     status: "check",
   },
   {
     title: "PHP & Laravel fundamentals",
-    excerpt: "Part of a school program, learning how to use PHP and Laravel integrate with database. Click me to check it out!.",
+    excerpt: "Part of a school program — learning PHP and Laravel and wiring them up to a database. Click to see the result!",
     date: "finished",
     readTime: "School",
     tags: ["PHP", "Laravel", "Bootstrap"],
@@ -147,28 +146,12 @@ const SKILLS_ROW1 = [
   { name: "Tailwind", icon: "fa-solid fa-wind", color: "var(--bg)", iconColor: "var(--text-2)" },
 ];
 
-const SKILLS_ROW2 = [
-  { name: "Tailwind", icon: "fa-solid fa-wind", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "MikroTik", icon: "fa-solid fa-network-wired", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "MySQL", icon: "fa-solid fa-database", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Linux", icon: "fa-brands fa-linux", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Nginx", icon: "fa-solid fa-server", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Git", icon: "fa-brands fa-git-alt", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Docker", icon: "fa-brands fa-docker", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Dart", icon: "fa-solid fa-code", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Spring Boot", icon: "fa-solid fa-leaf", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Java", icon: "fa-brands fa-java", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Laravel", icon: "fa-brands fa-laravel", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "PHP", icon: "fa-brands fa-php", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "Next.js", icon: "fa-brands fa-node-js", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "React", icon: "fa-brands fa-react", color: "var(--bg)", iconColor: "var(--text-2)" },
-  { name: "JavaScript", icon: "fa-brands fa-js", color: "var(--bg)", iconColor: "var(--text-2)" },
-];
+const SKILLS_ROW2 = [...SKILLS_ROW1].reverse();
 
 const NOW_LEARNING = [
   {
     title: "Spring Boot & REST APIs",
-    excerpt: "Working through backend fundamentals, controllers, service layers, and REST API annotations.",
+    excerpt: "Backend fundamentals — controllers, service layers and REST API annotations.",
     date: "In progress",
     readTime: "School",
     tags: ["Java", "Spring Boot"],
@@ -178,7 +161,7 @@ const NOW_LEARNING = [
   },
   {
     title: "Dart & OOP fundamentals",
-    excerpt: "Learning Dart's type system, null safety, and OOP patterns.",
+    excerpt: "Dart's type system, null safety and object-oriented patterns.",
     date: "In progress",
     readTime: "School",
     tags: ["Dart", "OOP"],
@@ -187,11 +170,11 @@ const NOW_LEARNING = [
     status: "clock",
   },
   {
-    title: "Flutter Self-learning",
-    excerpt: "Part of a school project, learning how Flutter UI works, mapping from data.",
+    title: "Flutter self-learning",
+    excerpt: "For a school project — learning how Flutter builds UI and renders screens from data.",
     date: "In progress",
     readTime: "Self-learn",
-    tags: ["Networking", "School"],
+    tags: ["Flutter", "Dart"],
     tagColors: ["amber", "gray"],
     href: "#",
     status: "clock",
@@ -199,10 +182,10 @@ const NOW_LEARNING = [
 ];
 
 const EDUCATION = [
-  { school: "Setec Institute", degree: "Management Information System", period: "2023 — Present", description: "Bachelor's Degree in Management Information Systems." },
-  { school: "Setec Institute", degree: "Design", period: "2021-2022", description: "Foundation Year of Bachelor's Degree in Design" },
-  { school: "Hunsen Borey 100 Khnorng High School", degree: "High School Diploma", period: "2018 — 2021", description: "Graduated with honors, rank C in overall grade." },
-  { school: "Sovannaphumi School", degree: "GEP", period: "2015 — 2019", description: "Completed General English Program Level 7" },
+  { school: "SETEC Institute", degree: "Management Information Systems", period: "2023 — Present", description: "Bachelor's Degree in Management Information Systems." },
+  { school: "SETEC Institute", degree: "Design", period: "2021 — 2022", description: "Foundation year of a Bachelor's Degree in Design." },
+  { school: "Hunsen Borey 100 Khnorng High School", degree: "High School Diploma", period: "2018 — 2021", description: "Completed high school, grade C overall." },
+  { school: "Sovannaphumi School", degree: "GEP", period: "2015 — 2019", description: "Completed the General English Program, Level 7." },
 ];
 
 const CHIP_COLORS = {
@@ -215,32 +198,13 @@ const CHIP_COLORS = {
   gray: { bg: "var(--bg)", color: "var(--text-3)", border: "transparent" },
 };
 
-function FontLoader() {
-  useEffect(() => {
-    const links = [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" },
-      { rel: "stylesheet", href: "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" },
-    ];
-    links.forEach((attrs) => {
-      if (document.querySelector(`link[href="${attrs.href}"]`)) return;
-      const el = document.createElement("link");
-      Object.entries(attrs).forEach(([k, v]) => (el[k] = v));
-      document.head.appendChild(el);
-    });
-  }, []);
-  return null;
-}
 function ThemeToggle() {
   const [theme, setTheme] = useState(null); // null until mounted — avoids hydration mismatch
 
   useEffect(() => {
-    const stored = localStorage.getItem("theme");
-    const system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    const initial = stored || system;
-    setTheme(initial);
-    document.documentElement.setAttribute("data-theme", initial);
+    const current = document.documentElement.getAttribute("data-theme")
+      || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    setTheme(current);
   }, []);
 
   const toggle = () => {
@@ -255,7 +219,8 @@ function ThemeToggle() {
   return (
     <button
       onClick={toggle}
-      aria-label="Toggle theme"
+      aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+      title={theme === "dark" ? "Light mode" : "Dark mode"}
       className="ios-card"
       style={{
         position: "fixed", top: 20, right: 20, zIndex: 100,
@@ -413,9 +378,10 @@ function SectionHeader({ eyebrow, title, desc }) {
   );
 }
 
-function Card({ children, style = {}, className = "", onClick }) {
+function Card({ children, style = {}, className = "", onClick, ...rest }) {
   return (
     <div
+      {...rest}
       onClick={onClick}
       className={`ios-card ${className}`.trim()}
       style={{
@@ -431,6 +397,7 @@ function Card({ children, style = {}, className = "", onClick }) {
 
 const NAV_ITEMS = [
   { id: "about", label: "About", icon: "fa-solid fa-user" },
+  { id: "education", label: "Education", icon: "fa-solid fa-school" },
   { id: "projects", label: "Projects", icon: "fa-solid fa-diagram-project" },
   { id: "skills", label: "Skills", icon: "fa-solid fa-star" },
   { id: "linux", label: "Linux", icon: "fa-brands fa-linux" },
@@ -443,6 +410,7 @@ function Nav() {
   const [active, setActive] = useState("");
   const tickingRef = useRef(false);
   const clickLockRef = useRef(false);
+  const clickTimerRef = useRef(null);
 
   useEffect(() => {
     const sections = NAV_ITEMS.map((n) => document.getElementById(n.id)).filter(Boolean);
@@ -476,8 +444,8 @@ function Nav() {
   const handleNavClick = (id) => {
     setActive(id);
     clickLockRef.current = true;
-    window.clearTimeout(handleNavClick._t);
-    handleNavClick._t = window.setTimeout(() => { clickLockRef.current = false; }, 700);
+    window.clearTimeout(clickTimerRef.current);
+    clickTimerRef.current = window.setTimeout(() => { clickLockRef.current = false; }, 700);
   };
 
   return (
@@ -499,6 +467,7 @@ function Nav() {
           onClick={() => handleNavClick(id)}
           className={`dock-btn${active === id ? " dock-active" : ""}`}
           aria-label={label}
+          aria-current={active === id ? "true" : undefined}
           style={{
             display: "flex", alignItems: "center", gap: 6,
             padding: "9px 0 9px 11px", borderRadius: 999,
@@ -527,8 +496,8 @@ function Hero() {
   return (
     <section style={{ padding: "5rem 0 3rem" }}>
       <Card className="h-card" style={{ padding: "2.5rem", overflow: "hidden", position: "relative" }}>
-        <motion.div style={{ position: "absolute", top: -60, right: -60, width: 220, height: 220, borderRadius: "50%", background: "#3d3b5d", opacity: .6, pointerEvents: "none", y: blob1Y, x: blob1X }} />
-        <motion.div style={{ position: "absolute", bottom: -40, left: -40, width: 150, height: 150, borderRadius: "50%", background: "#1a1148", opacity: .5, pointerEvents: "none", y: blob2Y, x: blob2X }} />
+        <motion.div style={{ position: "absolute", top: -60, right: -60, width: 220, height: 220, borderRadius: "50%", background: "radial-gradient(circle at 30% 30%, var(--accent), transparent 70%)", opacity: .35, filter: "blur(6px)", pointerEvents: "none", y: blob1Y, x: blob1X }} aria-hidden="true" />
+        <motion.div style={{ position: "absolute", bottom: -40, left: -40, width: 150, height: 150, borderRadius: "50%", background: "radial-gradient(circle at 60% 60%, #2BB673, transparent 70%)", opacity: .22, filter: "blur(6px)", pointerEvents: "none", y: blob2Y, x: blob2X }} aria-hidden="true" />
         <div className="hero-section" style={{ display: "flex", alignItems: "center", gap: "2.5rem", position: "relative", zIndex: 1 }}>
           <div className="h-avatar" style={{ flexShrink: 0, border: '10px solid var(--surface)', borderRadius: 999, overflow: 'hidden' }}>
             <div style={{
@@ -538,7 +507,7 @@ function Hero() {
               border: "0px solid var(--surface)",
               boxShadow: "0 0 0 1px var(--border-md)",
             }}>
-              <Image src="/img/rawh (3).JPG" alt="Sokdara" width={164} height={164} style={{ borderRadius: 999, objectFit: "cover", alignSelf: 'center', objectPosition: "center top" }} />
+              <Image src="/img/rawh (3).JPG" alt="Portrait of Neang Sokdara" width={164} height={164} preload sizes="164px" style={{ borderRadius: 999, objectFit: "cover", alignSelf: 'center', objectPosition: "center top" }} />
             </div>
           </div>
           <div style={{ flex: 1, minWidth: 0 }}>
@@ -599,7 +568,7 @@ function AboutSection() {
           <p style={{ fontSize: 15, color: "var(--text-2)", lineHeight: 1.75, marginBottom: 20 }}>
             {ABOUT.bio}
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 12 }}>
+          <div className="facts-grid">
             {ABOUT.facts.map((f) => (
               <div key={f.label} style={{
                 display: "flex", alignItems: "center", gap: 10,
@@ -841,7 +810,7 @@ function LinuxSection() {
               border: "0.5px solid var(--border-md)",
               color: "var(--text-2)", background: "var(--surface)", textDecoration: "none",
             }}>
-              <i className="fa-brands fa-youtube" aria-hidden="true" />
+              <i className="fa-brands fa-youtube" style={{ color: "#FF0033" }} aria-hidden="true" />
               Watch on YouTube
             </a>
           </div>
@@ -918,21 +887,32 @@ function VideoEditingCard() {
 }
 
 function BlogCard({ post, delay }) {
+  const isLink = post.href && post.href !== "#";
+  const open = () => { if (isLink) window.open(post.href, "_blank", "noopener,noreferrer"); };
+  const linkProps = isLink ? {
+    role: "link",
+    tabIndex: 0,
+    "aria-label": `${post.title} (opens in a new tab)`,
+    onKeyDown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } },
+  } : {};
   return (
     <PopCard delay={delay}>
-      <Card className="blog-card" style={{ padding: "1.25rem", height: "100%", display: "flex", flexDirection: "column" }}
-        onClick={() => { if (post.href && post.href !== "#") window.open(post.href, "_blank"); }}>
-        <div style={{ display: "flex", flexWrap: "wrap", marginBottom: 8 }}>
+      <Card className={`blog-card${isLink ? " is-link" : ""}`} style={{ padding: "1.25rem", height: "100%", display: "flex", flexDirection: "column" }}
+        onClick={open} {...linkProps}>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", marginBottom: 8 }}>
           {post.tags.map((t, i) => <Chip key={t} label={t} colorKey={post.tagColors[i] || "gray"} />)}
+          {isLink && (
+            <i className="fa-solid fa-arrow-up-right blog-arrow" style={{ marginLeft: "auto", fontSize: 12, color: "var(--accent)", paddingTop: 4 }} aria-hidden="true" />
+          )}
         </div>
-        <h3 style={{ height: 21, fontSize: 15, fontWeight: 700, color: "var(--text)", lineHeight: 1.4, marginBottom: 6, flex: 2 }}>{post.title}</h3>
-        <p style={{ fontSize: 13, color: "var(--text-2)", lineHeight: 1.6, marginBottom: 12 }}>{post.excerpt}</p>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <span style={{ fontSize: 11, color: "var(--text-3)", fontWeight: 500 }}>{post.date}</span>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 11, color: "var(--text-3)", fontWeight: 500 }}>
-            <i className={`fa-solid fa-${post.status}`} style={{ fontSize: 10 }} aria-hidden="true" />
-            {post.readTime}
+        <h3 style={{ fontSize: 15, fontWeight: 700, color: "var(--text)", lineHeight: 1.4, marginBottom: 6 }}>{post.title}</h3>
+        <p style={{ fontSize: 13, color: "var(--text-2)", lineHeight: 1.6, marginBottom: 12, flex: 1 }}>{post.excerpt}</p>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 10, borderTop: "0.5px solid var(--border)" }}>
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 11, color: post.status === "clock" ? "var(--accent)" : "var(--text-3)", fontWeight: 600 }}>
+            <i className={`fa-solid fa-${post.status === "clock" ? "circle-half-stroke" : "circle-check"}`} style={{ fontSize: 10 }} aria-hidden="true" />
+            {post.date}
           </span>
+          <span style={{ fontSize: 11, color: "var(--text-3)", fontWeight: 500 }}>{post.readTime}</span>
         </div>
       </Card>
     </PopCard>
@@ -959,23 +939,57 @@ function EduCard({ edu, delay }) {
   );
 }
 
-function ContactBtn({ label, href, icon, bgColor, iconColor }) {
+function ContactBtn({ label, href, icon, iconColor }) {
+  const external = !href.startsWith("mailto:");
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="contact-btn hover" style={{
-      width: 44, height: 44,
-      display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 2,
-      padding: "0.5rem 0.5rem", borderRadius: "100%",
-      background: "var(--footer)", border: "0.5px solid var(--border)",
-    }}>
-      <div style={{
-        width: 26, height: 26, borderRadius: '100%',
-        background: bgColor,
+    <a
+      href={href}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      className="contact-btn"
+      aria-label={label}
+      title={label}
+      style={{
+        width: 48, height: 48, borderRadius: "50%",
         display: "flex", alignItems: "center", justifyContent: "center",
-      }}>
-        <i className={icon} style={{ width: 26, height: 26, fontSize: 26, color: iconColor }} />
-      </div>
-      <span style={{ fontSize: 13, fontWeight: 600, color: "var(--text-2)" }}>{label}</span>
+        background: "var(--surface)", border: "0.5px solid var(--border-md)",
+        textDecoration: "none",
+      }}
+    >
+      <i className={icon} style={{ fontSize: 20, color: iconColor }} aria-hidden="true" />
     </a>
+  );
+}
+
+function ContactSection() {
+  const ref = useReveal();
+  return (
+    <section id="contact" style={{ marginBottom: "3.5rem" }}>
+      <SectionHeader eyebrow="say hello" title="Let's build something great" />
+      <div ref={ref} className="reveal">
+        <Card style={{ padding: "1.75rem", display: "flex", flexDirection: "column", gap: 18 }}>
+          <p style={{ fontSize: 15, color: "var(--text-2)", lineHeight: 1.7, maxWidth: 520 }}>
+            Have a project, an internship, or just want to talk tech? My inbox is open — I usually reply within a day.
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12 }}>
+            <a href={`mailto:${rawh.email}`} className="contact-btn" style={{
+              display: "inline-flex", alignItems: "center", gap: 8,
+              padding: "12px 22px", borderRadius: 999,
+              background: "var(--accent)", color: "#fff",
+              fontSize: 14, fontWeight: 600, textDecoration: "none", border: "none",
+            }}>
+              <i className="fa-solid fa-envelope" aria-hidden="true" />
+              {rawh.email}
+            </a>
+            <div className="contact-grid">
+              <ContactBtn label="GitHub" href={rawh.github} icon="fa-brands fa-github" iconColor="var(--text)" />
+              <ContactBtn label="LinkedIn" href={rawh.linkedin} icon="fa-brands fa-linkedin-in" iconColor="#0A66C2" />
+              <ContactBtn label="Telegram" href={rawh.telegram} icon="fa-brands fa-telegram" iconColor="#229ED9" />
+              <ContactBtn label="Facebook" href={rawh.facebook} icon="fa-brands fa-facebook-f" iconColor="#1877F2" />
+            </div>
+          </div>
+        </Card>
+      </div>
+    </section>
   );
 }
 
@@ -993,10 +1007,9 @@ function Footer() {
   );
 }
 
-export default function hehe() {
+export default function Home() {
   return (
     <>
-      <FontLoader />
       <ThemeToggle />
       <Nav />
       
@@ -1021,7 +1034,7 @@ export default function hehe() {
         </section>
         <section id="skills" style={{ marginBottom: "3.5rem" }}>
           <SectionHeader eyebrow="toolbox" title="Skills & tech" />
-          <div style={{ display: "flex", flexDirection: "column", gap: 10, margin: "0 -1.25rem" }}>
+          <div className="skills-bleed" style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             <SkillsTicker skills={SKILLS_ROW1} direction="left" speed={26} />
             <SkillsTicker skills={SKILLS_ROW2} direction="right" speed={32} />
           </div>
@@ -1044,16 +1057,7 @@ export default function hehe() {
             ))}
           </div>
         </section>
-        <section id="contact" style={{ marginBottom: "3.5rem" }}>
-          <SectionHeader eyebrow="say hello" title="Let's build something great" />
-          <div className="contact-grid">
-            <ContactBtn href={`mailto:${rawh.email}`} icon="fa-solid fa-envelope" bgColor="var(--footer)" iconColor="var(--text)" />
-            <ContactBtn href={rawh.github} icon="fa-brands fa-github" bgColor="var(--footer)" iconColor="var(--text)" />
-            <ContactBtn href={rawh.linkedin} icon="fa-brands fa-linkedin" bgColor="var(--footer)" iconColor="#0077B5" />
-            <ContactBtn href={rawh.telegram} icon="fa-brands fa-telegram" bgColor="var(--footer)" iconColor="#0088CC" />
-            <ContactBtn href={rawh.facebook} icon="fa-brands fa-facebook" bgColor="var(--footer)" iconColor="#1DA1F2" />
-          </div>
-        </section>
+        <ContactSection />
       </main>
       <Footer />
     </>
